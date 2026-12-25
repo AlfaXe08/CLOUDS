@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-415795400525.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/plated-course-511417-c5-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-aee86f",
+    "chat_replies": 3,
+    "instance": "12c47915",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " facesed widom come,\nAnd myself brother of her of those king.\n\nLEONTES:\nMy love,",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "2fc85620",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
